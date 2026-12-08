@@ -31,4 +31,4 @@ Power BI (Power Query, DAX), Excel
 ## Notes
 Currency is assumed to be US dollars. Box office is gross, and 2015 is a partial year (the data ends in August 2015).
 
-Read the full article on Medium: https://medium.com/@udurumerighteous/c33805398520
+Read the full article on Medium: https://medium.com/@udurumerighteous/what-drives-box-office-success-a-power-bi-analysis-of-1-000-movies-c33805398520
